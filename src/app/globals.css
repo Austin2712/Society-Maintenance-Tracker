@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --canvas-bg: #DFE7E1;
+  --surface-bg: #FFFFFF;
+  --text-primary: #1A241D;
+  --text-secondary: #2A382E;
+  --text-muted: #445348;
+  --text-subtle: #5B6B60;
+  --border-color: #D5DFD7;
+  --radius: 28px;
+}
+
+html.dark {
+  --canvas-bg: #0F1712;
+  --surface-bg: #18231C;
+  --text-primary: #EEF5F0;
+  --text-secondary: #D4E3D8;
+  --text-muted: #A8BCAE;
+  --text-subtle: #879C8E;
+  --border-color: #26382C;
+}
+
+body {
+  background-color: var(--canvas-bg);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Ensure clean border colors on dark mode */
+.dark .border-\[\#D5DFD7\],
+.dark .border-\[\#E0DED7\],
+.dark .border-\[\#EAE8E1\] {
+  border-color: var(--border-color) !important;
+}
+
+/* Custom Minimal Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--canvas-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #B8C7BD;
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #2D4335;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9DB0A3;
+}
+
+/* Shimmer animation */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, #E6EFEA 25%, #FFFFFF 50%, #E6EFEA 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}

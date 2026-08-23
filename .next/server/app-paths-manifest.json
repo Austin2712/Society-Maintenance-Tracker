@@ -1,0 +1,12 @@
+{
+  "/api/realtime/route": "app/api/realtime/route.js",
+  "/resident/settings/page": "app/resident/settings/page.js",
+  "/api/notices/route": "app/api/notices/route.js",
+  "/register/page": "app/register/page.js",
+  "/api/complaints/route": "app/api/complaints/route.js",
+  "/admin/settings/page": "app/admin/settings/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/admin/complaints/page": "app/admin/complaints/page.js",
+  "/api/complaints/[id]/verify-otp/route": "app/api/complaints/[id]/verify-otp/route.js",
+  "/api/complaints/[id]/route": "app/api/complaints/[id]/route.js"
+}
